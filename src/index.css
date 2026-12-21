@@ -1,0 +1,62 @@
+*{
+  margin: 0;
+  padding: 0;
+}
+
+
+.Header{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 10px;
+  direction: rtl;
+}
+
+.navbar{
+display: flex;
+flex-direction: row;
+width: 100%;
+gap: 4px;
+justify-content: center;
+
+ :hover{
+  background-color: aquamarine;
+  }
+}
+
+
+.logo{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  margin-right: 24px;
+  justify-content: flex-start;
+ :hover{
+  background-color: aquamarine;
+  }
+}
+
+.login{
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 10px;
+  justify-content: flex-end;
+  margin-left: 24px;
+  :hover{
+  background-color: aquamarine;
+  }
+}
+
+.btn{
+  border-radius: 8px;
+}
+
+.container{border: solid red  1px;}
+
+.picture{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  margin-top: 24px;
+}
